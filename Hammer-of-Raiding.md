@@ -7,8 +7,10 @@ TBA
 
 # Block Interact Overrides
 Which blocks one can interact with while carrying the hammer
+
 TBA
 
 # Special Interactions
 Block interactions that yield a different result using the hammer
+
 TBA
