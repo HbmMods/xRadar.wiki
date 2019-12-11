@@ -25,6 +25,9 @@ These buttons determine the current mode the flag will operate under:
 * **C:** SoI with 3 chunk radius, consumes money every 50 seconds
 # Raiding
 Unlike other inferior factions plugins, CatFac encourages proper raiding of territories. The interface of the flag pole allows foreign players to take over an area. If a player presses the capture button of a flag pole, it will automatically send an alert message to all online players of the owning clowder, including the exact coordinates of the flag. For more about raiding, see here //TODO: add raiding article
+
+If a flag is activated on already claimed ground, and the claim does not match the flag's owner, it will detonate.
+
 # TL;DR Flag Usage Tutorial
 1. Make sure you're in a clowder
 2. Place flag
