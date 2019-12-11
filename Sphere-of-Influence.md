@@ -11,3 +11,21 @@ CatFac's territory system is based on a by-chunk system, every single chunk can 
 On the border of each SoI, there is a small wall of particles that indicates where the SoI ends. By default, safe zones use green particles, war zones red ones and clowder land uses particles of the color chosen by the team leader. If two borders collide, the color chosen to be displayed will be a mix of the two claims, e.g. a yellow team sharing a border with a warzone (red) will result in those chunks showing an orange particle border.
 
 Furthermore, crossing a border will alert the player of the new territory they have entered, displaying both the territory's flag (or the player chosen one for clowder land) and name on the top of the screen. Players can enter enemy SoIs unhindered, unless they carry specific raiding equipment, in which case an alert is sent to all clowder members. For more, see here //TODO: raiding article
+
+# SoI: Where does it come from?
+Land claims can be generated in a few different ways. Special claims can only be created through admin commands, those are irrelevant to players. Clowder land claims however can be achieved in three ways:
+* Flag poles, which can be placed in any location, requiring province points to operate
+* Capture points, large metal roundels that can be found in the world which *generates* province points
+* Large flags, which are virtually the same as cap points but with a different aesthetic.
+
+# SoI Decay
+SoIs save the location of the flag/point that created them, as well as the faction they belong to. Unlike special claims, clowder land is prone to SoI decay which happen if:
+* the flag's chunk is loaded, but the claim is out of the flag's range
+* the flag's chunk is loaded, but the flag is not operational
+* the flag's chunk is loaded, but the flag is gone
+* the flag's chunk is not loaded, but the clowder has been disbanded
+
+However, decay will **not** happen if the chunk where the flag is supposed to be is unloaded, since it is impossible to determine whether the flag is operational or not, which in term prevents unwanted decay of the SoI simply because there's no players near the center.
+
+# Overclaiming
+By default, claimed chunks can not be replaced by SoIs. The exception is when a flag meets the criteria for decay, in which case the ownership is simply overridden. This usually happens when a working flag pole is being claimed by a different clowder, which causes the current SoI to be invalidated (marking it for decay) and generating a new SoI over it.
