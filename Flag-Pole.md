@@ -2,7 +2,9 @@ Unlike many other faction plugins, chunks cannot be claimed using a command. Ins
 
 # Appearance
 Flag poles have several optical indicators that can tell you on how or if they currently work. Most notably, the flag itself which will display the flag of the clowder that owns it (if it's a fresh flag, it'll be white).
+
 The flag's height also plays an important role. If the flag is hoisted, it'll stay locked in place and remain ready for operation. If the flag is not fully hoisted, it will slowly slide down unless a player of the owning faction is nearby, which will slowly lift the flag back up, locking it when it reaches the top.
+
 Another indicator of it's exterior is the base which will emit particles when active. If a flag is hoisted and claimed, but there's no particles, it usually means it is either out of money (see more below) or has no SoI mode set.
 
 # Interface
